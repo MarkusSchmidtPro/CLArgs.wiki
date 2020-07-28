@@ -1,5 +1,6 @@
 # Welcome to CLArgs documentation
 
+[Test](doc/TestPage.md)
 Master your Modern Console Apps made easy.
 
 * Create a `Command` that implements the functionality
