@@ -3,10 +3,8 @@
     "content": [
       {
         "files": [
-          "readme.md",
-          "index.md",
-          "doc/**/*.md",
-         "toc.yml"
+          "home.md", "index.md", "toc.yml",
+          "doc/**/*.md"
         ]
         , "exclude":["_site.docfx/**"]
       }
@@ -15,8 +13,6 @@
       {
         "files": [
           "doc/**/*.assets/*",
-          "_site.docfx/**",
-          "index.html", 
           ".nojekyll"
         ]
       }
@@ -32,8 +28,8 @@
     "fileMetadataFiles": [],
     "template": [
       "default"
-      , "doc/_doc.fx/templates/docfx-material/material"
-      , "doc/_doc.fx/templates/msPro"
+      , "_site.docfx/templates/docfx-material/material"
+      , "_site.docfx/templates/msPro"
     ],
     "globalMetadata": {
       "_enableSearch": "true"

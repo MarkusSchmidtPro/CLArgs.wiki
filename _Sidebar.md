@@ -1,1 +1,1 @@
-# Home
+# [GitHub.io](msc4266.github.io/clargs/)
