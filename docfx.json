@@ -1,0 +1,78 @@
+{
+  "build": {
+    "content": [
+      {
+        "files": [
+          "readme.md",
+          "index.md",
+          "doc/**/*.md",
+         "toc.yml"
+        ]
+        , "exclude":["_site.docfx/**"]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "doc/**/*.assets/*",
+          "_site.docfx/**",
+          "index.html", 
+          ".nojekyll"
+        ]
+      }
+    ],
+    "overwrite": [
+      {
+        "exclude": [
+          "obj/**"
+        ]
+      }
+    ],
+    "globalMetadataFiles": [],
+    "fileMetadataFiles": [],
+    "template": [
+      "default"
+      , "doc/_doc.fx/templates/docfx-material/material"
+      , "doc/_doc.fx/templates/msPro"
+    ],
+    "globalMetadata": {
+      "_enableSearch": "true"
+    },
+    "postProcessors": [
+      "ExtractSearchIndex"
+    ],
+    "markdownEngineName": "markdig",
+    "keepFileLink": false,
+    "noLangKeyword": false,
+    "cleanupCacheHistory": true,
+    "disableGitFeatures": false
+  }
+  // , "pdf": {
+  //   "content": [
+  //     {
+  //       "files": [
+  //         "docs/**/*.md",
+  //         "docs/**/toc.yml",
+  //         "toc.yml",
+  //         "*.md"
+  //       ]
+  //     }
+  //   ],
+  //   "resource": [
+  //     {
+  //       "files": [
+  //         "docs/**/*.assets/*"
+  //       ]
+  //     }
+  //   ],
+  //   "overwrite": [
+  //     {
+  //       "exclude": [
+  //         "obj/**",
+  //         "_site/**"
+  //       ]
+  //     }
+  //   ],
+  //   "dest": "..\\pdf"
+  // }
+}
